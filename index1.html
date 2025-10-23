@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DiceBeat 🎲 | Study with Fun</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://em-content.zobj.net/source/microsoft-teams/337/game-die_1f3b2-fe0f.png" type="image/png">
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="logicbuild" href="script.js" />
+</head>
+<body>
+  <header>
+    <h1 class="title">🎲 DiceBeat — Study with Fun 🎧</h1>
+  </header>
+
+  <!-- Dice Section -->
+  <section class="dice-section">
+    <div class="dice-container">
+      <div id="dice" class="dice">🎲</div>
+      <button id="rollBtn" class="btn">Roll the Dice</button>
+    </div>
+    <p id="diceNumber" class="number-display">Roll to Get Your Study Time!</p>
+  </section>
+
+  <!-- Timer Section -->
+  <section class="timer-section">
+    <h2>⏳ Study Countdown</h2>
+    <div id="timerDisplay" class="timer">00:00:00</div>
+    <div class="break-buttons">
+      <button class="btn" id="break5">5 min Break</button>
+      <button class="btn" id="break10">10 min Break</button>
+    </div>
+  </section>
+
+  <!-- Course + Motivation Section -->
+  <section class="course-section">
+    <h2>📚 Next Course / Motivation</h2>
+    <p id="motivationText">Keep rolling for your next study challenge!</p>
+  </section>
+
+  <!-- Challenge Section -->
+  <section class="challenge-section">
+    <h2>⚔️ One-to-One Study Challenge</h2>
+    <p>Challenge a random person online with the same dice time!</p>
+    <button id="challengeBtn" class="btn">Find Opponent</button>
+    <p id="challengeStatus"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 DiceBeat | Stay motivated 🎓</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
